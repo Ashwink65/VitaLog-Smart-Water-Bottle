@@ -1,0 +1,10 @@
+# Secrets & local config
+.env
+config.js
+firebase-config.js
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
